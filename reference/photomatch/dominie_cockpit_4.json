@@ -1,0 +1,39 @@
+{
+ "photo": "reference/dominie_cockpit_4.jpg",
+ "points": {
+  "dial_rpm1": [
+   522,
+   208
+  ],
+  "dial_rpm2": [
+   562,
+   208
+  ],
+  "dial_jpt1": [
+   522,
+   246
+  ],
+  "dial_jpt2": [
+   562,
+   246
+  ],
+  "dial_pl1": [
+   522,
+   285
+  ],
+  "dial_pl2": [
+   561,
+   285
+  ],
+  "dial_flap": [
+   627,
+   208
+  ],
+  "glare_lamp_L": [
+   22,
+   191
+  ]
+ },
+ "notes": "Centreline, slightly low.  Engine gauges and flap dial read from a 3x gridded crop (about 1 px); the vent and yoke hubs from the full photo (about 5 px).  Photo CAGS panel: x 415-682, y 75-120; CAGS lamps at (447, 99) and (668, 100).  The yoke hubs are left out: the yokes' fore-aft position in the photo is unknown.",
+ "centreline": true
+}

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="297mm"
+   height="210mm"
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="hs125_pedestal.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="1.28"
+     inkscape:cx="447.65625"
+     inkscape:cy="333.20313"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <sodipodi:guide
+       position="23.161033,218.32756"
+       orientation="1,0"
+       id="guide1"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="179.30283,215.7252"
+       orientation="1,0"
+       id="guide2"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="21.599616,16.123938"
+       orientation="0,-1"
+       id="guide3"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="187.6304,107.20665"
+       orientation="0,-1"
+       id="guide4"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="59.252788,193.62268"
+       orientation="1,0"
+       id="guide5"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 23.421269 8.8818509 V 99.930748 C 25.733563 83.538078 35.051864 86.995762 42.938993 86.398459 l 70.484147 -0.184015 c 10.60551 1.049844 10.44437 5.137719 18.49673 4.876397 9.76668 0.236429 9.60875 -4.397442 18.49672 -4.692377 l 17.43584 -8.327562 V 39.035447 L 115.80516 14.312998 H 59.333881 V 8.5877986 H 23.421269 Z"
+       id="top_view_pedestal"
+       sodipodi:nodetypes="ccccccccccccc" />
+    <rect
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.324895"
+       id="edge_view_elevator_trim_wheel"
+       width="74.233093"
+       height="4.1234317"
+       x="40.07769"
+       y="95.098129" />
+    <circle
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.4"
+       id="top_view_aileron_trim_knob"
+       cx="131.38661"
+       cy="77.470261"
+       r="11.224907" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 23.161033,193.74594 v -75.6084 h 35.723725 c 21.452462,-14.73482 39.330667,-9.90045 56.308552,0 h 26.73236 c 13.21932,0.3708 24.61343,12.43926 24.42377,28.86795 v 46.57815 z"
+       id="path5"
+       sodipodi:nodetypes="cccccccc" />
+    <rect
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.4"
+       id="top_view_lp_cock_protrusion"
+       width="11.040892"
+       height="30.914499"
+       x="167.82155"
+       y="43.059479" />
+    <rect
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.408632"
+       id="side_view_aileron_trim_knob"
+       width="22.566868"
+       height="7.7984576"
+       x="120.16603"
+       y="109.30358" />
+    <path
+       id="side_view_lp_cock_protrusion"
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.4"
+       d="m 166.44419,154.97709 h 0.58075 c 16.31459,13.31966 14.1889,25.80113 0,37.73427 h -0.58075 z"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       id="path6"
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.4"
+       d="m 166.44419,154.97709 h 0.58075 c 16.31459,13.31966 14.1889,25.80113 0,37.73427 h -0.58075 z"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 143.25871,117.84393 c 7.28379,0.58124 13.92594,4.89194 17.30246,9.98959"
+       id="side_view_flap_lever_slot"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 152.70382,120.87682 c 10.98754,6.50907 13.93431,16.46418 14.06819,27.62481"
+       id="side_view_hp_cock_slot"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.123665px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 58.860815,117.8635 c 16.133689,-3.45859 34.741719,-3.90571 56.944735,0.0225"
+       id="side_view_throttle_lever_slot"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.19974px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 58.894669,117.80628 c 16.870316,-2.86648 35.596691,-2.88814 56.877011,0.0589"
+       id="side_view_airbrake_lever_slot"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.207812px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 66.450271,116.56243 c 14.899247,-1.9721 16.774871,-1.35418 27.565116,-1.41818"
+       id="side_view_parking_brake_lever_slot"
+       sodipodi:nodetypes="cc" />
+    <rect
+       style="fill:#f4eed7;fill-opacity:0.24359;stroke:#000000;stroke-width:0.408632"
+       id="side_view_rudder_trim_knob"
+       width="22.566868"
+       height="7.7984576"
+       x="-167.48103"
+       y="166.61761"
+       transform="rotate(-90)" />
+  </g>
+</svg>

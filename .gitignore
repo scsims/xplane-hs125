@@ -1,0 +1,27 @@
+# --- Generated and local -----------------------------------------------------
+# the built aircraft (python3 build.py): it holds files copied from your X-Plane
+build/
+# previews, logs and check output
+.cache/
+.venv/
+__pycache__/
+*.pyc
+*:Zone.Identifier
+.claude/settings.local.json
+
+# --- Third-party reference material: kept locally, never published ------------
+# The scanned manuals and brochures, their OCR text, and the photographs found on
+# the web are other people's copyright.  Only our own notes about them are kept:
+# reference/INDEX.md (topic -> page), reference/FIGURES.md and the photo-match marks.
+reference/*
+!reference/INDEX.md
+!reference/FIGURES.md
+!reference/photomatch/
+reference/photomatch/*
+!reference/photomatch/*.json
+
+# photographs copied into the shape brief (the renders and drawings stay)
+docs/shape-brief/photos/
+
+# release zips (tools/release.py): attached to GitHub releases, not committed
+dist/

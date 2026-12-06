@@ -1,0 +1,5 @@
+{"photo": "reference/hs125_dominie_cockpit.jpg",
+ "points": {"glare_lamp_L": [65, 248], "glare_lamp_R": [1120, 258],
+            "yoke_hub_L": [305, 487], "yoke_hub_R": [878, 485],
+            "main_lower_L": [140, 470], "main_lower_R": [1010, 470]},
+ "notes": "Later-mod Dominie panel: only structure is marked. Pixel positions read from a gridded copy (about 5 px)."}

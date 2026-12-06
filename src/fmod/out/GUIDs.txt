@@ -1,0 +1,48 @@
+{3a6ac5da-6104-4fb8-a895-23419833090e} bank:/Master Bank
+{a277e50e-107f-03fa-2edc-a9bf69c00f96} bank:/Master Bank.strings
+{9f08114d-36ec-44cc-b8bf-b2babda09f9e} bus:/
+{7f7c05a4-e05a-4d44-94fe-d4691147a9b7} bus:/Master
+{e3492bec-f854-4fbb-b2bc-23586269032e} bus:/Master/Copilot
+{a5a85a81-afd5-4425-9dc2-6e50f7776e6a} bus:/Master/Exterior Processed
+{06db5351-0b2f-4648-b97a-a33b40a00e11} bus:/Master/Exterior Processed/Aircraft
+{b6c156f1-9861-405c-a622-92b2ab8010a7} bus:/Master/Exterior Processed/Environment
+{8dbbc9d7-a954-4ed0-b1f1-f8111b03cbd1} bus:/Master/Exterior Unprocessed
+{751f5066-4651-4afb-a410-4cb9db0894c9} bus:/Master/Interior
+{d8526059-b27c-4eae-9b14-a1ee1cb3dfa1} bus:/Master/Radios
+{77575f3b-b9cd-4bff-9056-637cff744a14} bus:/Master/UI
+{df10c1cd-1b7b-41c1-a552-0e54115466b8} event:/cockpit/click
+{2d4c9783-b258-450b-b130-a7b9d8c65902} event:/engines/exterior_1
+{46ac4217-4d73-4f58-b3ff-964e49b465fd} event:/engines/exterior_2
+{2f80ec34-e2e7-4996-ae2d-1f543016c26a} event:/engines/interior_1
+{e0209bf4-a133-4298-8d75-a03a07543bd8} event:/engines/interior_2
+{a9960e8e-9f7a-490b-91cb-7bdb91da4ff9} event:/engines/starter
+{81625f9d-5bd8-41ec-8cc4-dbc851883e88} event:/engines/starter_tail
+{a7623bec-682e-4beb-bedc-19c574289e0e} event:/environment/airbrake
+{86dc104b-203f-4645-992e-cb125c47e7ac} event:/environment/airflow
+{5c372bec-6b9c-4e79-b77e-7149ffc0920e} event:/environment/gear_airflow
+{f4ed8c19-6700-4474-9f51-dc880991ebeb} event:/environment/ground_roll
+{c15bdde6-8a26-4dfe-a80e-4d66d66f5a6a} event:/environment/rain
+{c78d7334-a2a8-48ea-8dee-799ac1a3371c} event:/environment/touchdown
+{6f062dc3-d131-41b8-8a01-051013da7241} event:/mechanical/flap_motor
+{b934f8fb-4a49-40ae-be37-c816b67d17f7} event:/mechanical/flap_tail
+{1f98b0e4-9e9d-422f-8f7a-39a2f5458b18} event:/mechanical/gear_motor
+{7f8604b0-6b06-4e20-ac36-1c7d5f3dc718} event:/mechanical/gear_tail
+{217b5838-7a3d-4803-a099-b02e82e5f4cc} event:/mechanical/gear_thunk
+{f6e3dbe1-700e-4ad7-82d4-bd6922b6117d} event:/radio/ident_adf
+{d161b832-cfc0-425e-991a-36b92a62f984} event:/radio/ident_nav
+{1e85791b-48f2-4112-94da-698d2e57b583} event:/radio/marker_inner
+{c081d677-d3e4-4e7c-83e2-3637ee0ddf48} event:/radio/marker_middle
+{ffbe22eb-42cf-4f82-b2c6-01e3c2c362fc} event:/radio/marker_outer
+{128545d4-0e01-40e4-ac27-49e4a636c0f8} event:/warnings/bell_tail
+{48d3acc7-b854-4aa4-9656-25595c982f0f} event:/warnings/fire_bell
+{e3fc844a-4972-4190-af79-22c6aeff5b89} event:/warnings/horn
+{e18fa3d1-e74a-4656-a930-3d14da3d813b} event:/warnings/horn_tail
+{33676134-197a-409e-9ab0-5c83f1e49679} event:/warnings/stick_shaker
+{fbb1bf0f-af68-41f4-8ae9-9d3a28846db2} parameter:/hs125.snd.ident_lvl[#]
+{e912cd34-9d74-4581-bdb5-e182b1b5cae3} parameter:/hs125.snd.mkr_vol
+{aa5d7d4e-3098-46d0-808d-2634fccbc656} parameter:/hs125.snd.roll_kt
+{dbea7d4f-495b-459f-beb0-76a80ca6ae08} parameter:/sim.flightmodel.position.indicated_airspeed
+{9beb4188-6430-4af5-8188-bd4fc321bcd3} parameter:/sim.flightmodel2.engines.N1_percent[#]
+{1688db1e-cbed-459a-b86c-7f0c379b10b0} parameter:/sim.operation.sound.inside_ratio[0]
+{e50a1efe-8d78-4ef6-8c85-9a1455bbd368} parameter:/sim.weather.precipitation_on_aircraft_ratio
+{96d91abe-3b54-43d3-8089-2cc425bc38a8} snapshot:/in_cockpit
